@@ -97,3 +97,34 @@ Welcome to the pandas-challenge wiki!
   </tbody>
 </table>
 </div>
+
+<div>
+<table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Number of Schools</th>
+      <th>Total Students</th>
+      <th>Total Budget</th>
+      <th>Average Math Score</th>
+      <th>Average Reading Score</th>
+      <th>Percentage Passing Math</th>
+      <th>Percentage Passing Reading</th>
+      <th>Percentage Overall Passing</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>0</th>
+      <td>15</td>
+      <td>39,170</td>
+      <td>$24,649,428.00</td>
+      <td>78.985371</td>
+      <td>81.87784</td>
+      <td>74.980853</td>
+      <td>85.805463</td>
+      <td>65.172326</td>
+    </tr>
+  </tbody>
+</table>
+</div>
